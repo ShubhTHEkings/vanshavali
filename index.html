@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kandaji Patil Vada | Vanshaval</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-shape bg-shape-1"></div>
+  <div class="bg-shape bg-shape-2"></div>
+
+  <header class="hero container">
+    <p class="eyebrow">Family Heritage Archive</p>
+    <h1>Kandaji Patil Vada Vanshaval</h1>
+    <p class="subtitle">
+      Dhadhisagar -> Gangurde | Suryavansh | Bharadwaj Gotra | Fulmali Parampara
+    </p>
+    <div class="identity-grid">
+      <div class="id-card"><h3>Mool Surname</h3><p>Dhadhisagar</p></div>
+      <div class="id-card"><h3>Topan Name</h3><p>Gangurde</p></div>
+      <div class="id-card"><h3>Vansh</h3><p>Suryavansh</p></div>
+      <div class="id-card"><h3>Gotra</h3><p>Bharadwaj Rushi</p></div>
+      <div class="id-card"><h3>Kulswamini</h3><p>Tuljapur Bhavani, Hinglaj (Dugav)</p></div>
+      <div class="id-card"><h3>Kuldevata</h3><p>Khandoba</p></div>
+      <div class="id-card full"><h3>Panch Palavi</h3><p>Arkhad, Borkhad, Sandadi, Rui, Amba/Umbar</p></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2>Fulmali Parampara</h2>
+      <div class="parampara-grid">
+        <article class="panel">
+          <h3>Mahadev Niyam</h3>
+          <ul>
+            <li>Wake early at dawn, keep purity, do daily puja-path.</li>
+            <li>Tulsi plant at home is essential in Fulmali identity.</li>
+            <li>Atithi satkar (guest respect) is a sacred duty.</li>
+            <li>Offer namaskar to Savata Mali.</li>
+          </ul>
+        </article>
+        <article class="panel quote">
+          <h3>Jayghosh Parampara</h3>
+          <p>
+            "Bhavani matacha ek swarajya cha raja hota..."
+            <br />
+            "Chhatrapati Shivaji Maharaj ki jay"
+            <br />
+            "Tulja Bhavani Mata ki jay"
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Historical Migration Graph</h2>
+      <p class="helper">Interactive route map of traditional movement path and major historical context.</p>
+      <div class="map-card">
+        <div id="migrationMap" aria-label="Family migration map"></div>
+        <div class="route-legend" id="routeLegend"></div>
+      </div>
+
+      <div class="timeline-wrap">
+        <div class="timeline route-chips">
+          <div class="node"><span>Kashi</span></div>
+          <div class="arrow"></div>
+          <div class="node"><span>Ujjain</span></div>
+          <div class="arrow"></div>
+          <div class="node"><span>Bhimashankar</span></div>
+          <div class="arrow"></div>
+          <div class="node"><span>Devgiri / Daulatabad</span></div>
+          <div class="arrow"></div>
+          <div class="node"><span>Paithan</span></div>
+          <div class="arrow"></div>
+          <div class="node"><span>Kulsambri</span></div>
+          <div class="arrow"></div>
+          <div class="node"><span>Virgaon</span></div>
+          <div class="arrow"></div>
+          <div class="node"><span>Diguad (Vatandar)</span></div>
+          <div class="arrow"></div>
+          <div class="node final"><span>Tisgaon, Chandwad</span></div>
+        </div>
+      </div>
+
+      <article class="panel story">
+        <h3>Ramjirav Baba: Vir Yoddha Smruti</h3>
+        <p>
+          During the Nizamshahi period, severe oppression affected the Hindu community. Family oral history records that
+          Mulpurush Ramjirav Baba fought bravely against this injustice. Even after major injury to his left side, he
+          continued fighting for around half an hour. His wife Kustrai is remembered in family memory for sati.
+        </p>
+      </article>
+
+      <article class="panel story">
+        <h3>Tisgaon Community Legacy</h3>
+        <p>
+          In Tisgaon, local social structure included jagirdar influence and shared village administration. Family memory
+          highlights cooperation in police patil responsibilities and Maruti Mandir construction with mutual respect.
+        </p>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Generation Graph (Vansh Vistar)</h2>
+      </div>
+
+      <div class="generation-board">
+        <div class="gen-row">
+          <div class="gen-label">Gen 1</div>
+          <div class="gen-nodes">
+            <div class="gen-node">Deuji Baba</div>
+          </div>
+        </div>
+
+        <div class="gen-row">
+          <div class="gen-label">Gen 2</div>
+          <div class="gen-nodes">
+            <div class="gen-node">Kalu Bhaa</div>
+          </div>
+        </div>
+
+        <div class="gen-row">
+          <div class="gen-label">Gen 3</div>
+          <div class="gen-nodes">
+            <div class="gen-node">Bhima Baba + Tagabai</div>
+          </div>
+        </div>
+
+        <div class="gen-row">
+          <div class="gen-label">Gen 4</div>
+          <div class="gen-nodes">
+            <div class="gen-node">Beru Baba</div>
+            <div class="gen-node soft">Hari Baba</div>
+            <div class="gen-node soft">Pandu Baba</div>
+            <div class="gen-node soft">Yesu Baba</div>
+            <div class="gen-node soft">Khandu Baba</div>
+          </div>
+        </div>
+
+        <div class="gen-row">
+          <div class="gen-label">Gen 5</div>
+          <div class="gen-nodes">
+            <div class="gen-node">Gangaram + Abhabai</div>
+            <div class="gen-node soft">Kondaji</div>
+            <div class="gen-node soft">Savlaram</div>
+          </div>
+        </div>
+
+        <div class="gen-row">
+          <div class="gen-label">Gen 6</div>
+          <div class="gen-nodes">
+            <div class="gen-node soft">Beru Baba</div>
+            <div class="gen-node">Lanu Baba + Muktabai</div>
+            <div class="gen-node soft">Abhaji Rav</div>
+            <div class="gen-node soft">Savaji Rav</div>
+            <div class="gen-node soft">Jaibai</div>
+            <div class="gen-node soft">Saibai</div>
+            <div class="gen-node soft">Kondabai</div>
+          </div>
+        </div>
+
+        <div class="gen-row">
+          <div class="gen-label">Gen 7</div>
+          <div class="gen-nodes">
+            <div class="gen-node soft">Mala Baba</div>
+            <div class="gen-node">Mhaypati Baba</div>
+            <div class="gen-node soft">Rhai</div>
+            <div class="gen-node soft">Mhai</div>
+          </div>
+        </div>
+
+        <div class="gen-row">
+          <div class="gen-label">Gen 8</div>
+          <div class="gen-nodes">
+            <div class="gen-node">Kondaji + Gangabai</div>
+            <div class="gen-node soft">Muka Baba</div>
+            <div class="gen-node soft">Bala Baba</div>
+            <div class="gen-node soft">Chandrabhaga</div>
+          </div>
+        </div>
+
+        <div class="gen-row">
+          <div class="gen-label">Gen 9</div>
+          <div class="gen-nodes">
+            <div class="gen-node">Vithal (Grandfather)</div>
+            <div class="gen-node soft">Murlidhar</div>
+            <div class="gen-node soft">Pundlik</div>
+            <div class="gen-node soft">Vasantrao</div>
+            <div class="gen-node soft">Kharbhari (died early)</div>
+            <div class="gen-node soft">Niuruti Rav</div>
+            <div class="gen-node soft">Indubai</div>
+            <div class="gen-node soft">Sarubai</div>
+            <div class="gen-node soft">Kesarbai</div>
+          </div>
+        </div>
+
+        <div class="gen-row">
+          <div class="gen-label">Gen 10</div>
+          <div class="gen-nodes">
+            <div class="gen-node">Shantaram + Gayabai</div>
+            <div class="gen-node">Dashrath + Surekha</div>
+            <div class="gen-node">Dipak + Manisha</div>
+            <div class="gen-node soft">Minabai (married Pandurang Gadekar)</div>
+          </div>
+        </div>
+
+        <div class="gen-row">
+          <div class="gen-label">Gen 11</div>
+          <div class="gen-nodes">
+            <div class="gen-node">Harshad + Tejasvani</div>
+            <div class="gen-node soft">Rupali</div>
+            <div class="gen-node soft">Rushali</div>
+            <div class="gen-node">Shubham</div>
+            <div class="gen-node soft">Sonali</div>
+            <div class="gen-node">Om</div>
+            <div class="gen-node soft">Arti</div>
+            <div class="gen-node soft">Kirti</div>
+          </div>
+        </div>
+
+        <div class="gen-row">
+          <div class="gen-label">Gen 12</div>
+          <div class="gen-nodes">
+            <div class="gen-node">Rajvir</div>
+            <div class="gen-node soft">Ojasvi</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="branch-grid">
+        <article class="panel">
+          <h3>Main Line Details</h3>
+          <p><strong>Mhaypati Baba marriages:</strong> 1st Shivbai (no son), 2nd Rakhmabai -> Kondaji, Muka Baba, Bala Baba, Chandrabhaga.</p>
+          <p><strong>Vithal marriages:</strong> 1st Shevantabai (no son), 2nd Shevtabai/Kamlabai -> Shantaram, Dashrath, Dipak, Minabai.</p>
+        </article>
+        <article class="panel">
+          <h3>Current Living Branches</h3>
+          <p><strong>Shantaram branch:</strong> Harshad, Rupali, Rushali -> Harshad line: Rajvir, Ojasvi.</p>
+          <p><strong>Dashrath branch:</strong> Shubham, Sonali.</p>
+          <p><strong>Dipak branch:</strong> Om, Arti, Kirti.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>Prepared from family oral history of Kandaji Patil Vada.</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="script.js"></script>
+</body>
+</html>

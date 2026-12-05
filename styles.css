@@ -1,0 +1,386 @@
+:root {
+  --bg: #fff7eb;
+  --bg-2: #ffe7c2;
+  --ink: #2d1f12;
+  --brand: #9a3f0f;
+  --brand-2: #d1651d;
+  --leaf: #496c2f;
+  --card: #fffdf8;
+  --line: #d9bb8f;
+  --shadow: 0 16px 40px rgba(90, 38, 8, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 15% 20%, #fff2db 0%, transparent 35%),
+    radial-gradient(circle at 85% 12%, #ffe0b4 0%, transparent 30%),
+    linear-gradient(180deg, var(--bg) 0%, #fff1dc 100%);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.bg-shape {
+  position: fixed;
+  z-index: -1;
+  filter: blur(4px);
+  opacity: 0.35;
+}
+
+.bg-shape-1 {
+  width: 380px;
+  height: 380px;
+  border-radius: 56% 44% 59% 41% / 43% 50% 50% 57%;
+  top: -140px;
+  left: -120px;
+  background: linear-gradient(120deg, #ffd18f, #e99c52);
+}
+
+.bg-shape-2 {
+  width: 300px;
+  height: 300px;
+  border-radius: 51% 49% 39% 61% / 63% 44% 56% 37%;
+  right: -110px;
+  bottom: 18%;
+  background: linear-gradient(120deg, #d2e39d, #95b66c);
+}
+
+.container {
+  width: min(1200px, 92vw);
+  margin: 0 auto;
+}
+
+.hero {
+  padding: 3.2rem 0 1.8rem;
+  animation: fadeUp 600ms ease both;
+}
+
+.eyebrow {
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--brand-2);
+  margin-bottom: 0.4rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Cinzel", serif;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(1.6rem, 4.2vw, 3.2rem);
+  line-height: 1.12;
+  color: #3a220f;
+}
+
+.subtitle {
+  margin-top: 0.85rem;
+  max-width: 880px;
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.identity-grid {
+  margin-top: 1.4rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.85rem;
+}
+
+.id-card {
+  background: var(--card);
+  border: 1px solid #efd6af;
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+  box-shadow: var(--shadow);
+}
+
+.id-card.full {
+  grid-column: 1 / -1;
+}
+
+.id-card h3 {
+  font-size: 0.85rem;
+  color: var(--brand);
+  margin-bottom: 0.35rem;
+}
+
+.id-card p {
+  margin: 0;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.section {
+  margin: 2rem 0;
+  padding: 1.3rem;
+  border: 1px solid #ebcfaa;
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.55));
+  box-shadow: var(--shadow);
+  animation: fadeUp 700ms ease both;
+}
+
+.section h2 {
+  font-size: clamp(1.2rem, 2vw, 1.8rem);
+  color: #42230f;
+  margin-bottom: 1rem;
+}
+
+.helper {
+  margin-top: -0.45rem;
+  margin-bottom: 1rem;
+  font-size: 0.92rem;
+  color: #6b553d;
+}
+
+.parampara-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.panel {
+  background: var(--card);
+  border: 1px solid #ecd4b2;
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+.panel h3 {
+  font-size: 1rem;
+  color: var(--brand);
+  margin-bottom: 0.55rem;
+}
+
+.panel ul {
+  margin: 0;
+  padding-left: 1rem;
+  line-height: 1.6;
+}
+
+.quote {
+  background: linear-gradient(120deg, #fff9ef, #f3ffe7);
+}
+
+.quote p {
+  margin: 0;
+  line-height: 1.8;
+  font-weight: 700;
+}
+
+.map-card {
+  background: #fffdf8;
+  border: 1px solid #ecd4b2;
+  border-radius: 14px;
+  padding: 0.8rem;
+  box-shadow: var(--shadow);
+  margin-bottom: 0.9rem;
+}
+
+#migrationMap {
+  width: 100%;
+  height: 420px;
+  border-radius: 10px;
+  border: 1px solid #e6c79f;
+}
+
+.route-legend {
+  margin-top: 0.7rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.route-stop {
+  border: 1px solid #e8c79d;
+  background: #fff;
+  border-radius: 999px;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #5c3417;
+}
+
+.route-stop b {
+  color: #9a3f0f;
+}
+
+.timeline-wrap {
+  overflow-x: auto;
+  padding-bottom: 0.7rem;
+}
+
+.timeline {
+  min-width: 1100px;
+  display: grid;
+  grid-template-columns: repeat(19, max-content);
+  gap: 0.55rem;
+  align-items: center;
+}
+
+.route-chips {
+  padding-bottom: 0.25rem;
+}
+
+.node {
+  background: #fff;
+  border: 2px solid #efc793;
+  color: #4a2a14;
+  border-radius: 999px;
+  padding: 0.55rem 0.9rem;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 6px 15px rgba(99, 49, 17, 0.15);
+}
+
+.node.final {
+  border-color: #7ea44d;
+  background: #f4ffe9;
+}
+
+.arrow {
+  width: 28px;
+  height: 2px;
+  background: #b07141;
+  position: relative;
+}
+
+.arrow::after {
+  content: "";
+  position: absolute;
+  right: -1px;
+  top: -4px;
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 8px solid #b07141;
+}
+
+.story {
+  margin-top: 1rem;
+  border-left: 5px solid #c66622;
+}
+
+.story p {
+  margin: 0;
+  line-height: 1.65;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.9rem;
+}
+
+.generation-board {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.gen-row {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 0.75rem;
+  align-items: start;
+  border: 1px solid #e8ca9d;
+  border-radius: 14px;
+  background: #fffefb;
+  padding: 0.65rem;
+}
+
+.gen-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 0.85rem;
+  color: #fff;
+  background: linear-gradient(130deg, #8e3b0f, #c95f1f);
+}
+
+.gen-nodes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.gen-node {
+  background: #fff;
+  border: 1px solid #e3c69f;
+  border-radius: 999px;
+  padding: 0.4rem 0.75rem;
+  font-weight: 700;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: #3b2312;
+}
+
+.gen-node.soft {
+  background: #fffbf4;
+  color: #654121;
+  border-style: dashed;
+}
+
+.branch-grid {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 0.9rem;
+}
+
+.branch-grid .panel p {
+  margin: 0.5rem 0 0;
+  line-height: 1.6;
+}
+
+.footer {
+  padding: 0.4rem 0 2rem;
+  font-size: 0.9rem;
+  color: #634730;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 1rem;
+  }
+
+  #migrationMap {
+    height: 320px;
+  }
+
+  .gen-row {
+    grid-template-columns: 1fr;
+  }
+
+  .gen-label {
+    width: fit-content;
+    padding: 0.45rem 0.7rem;
+  }
+}
